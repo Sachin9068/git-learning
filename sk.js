@@ -1,5 +1,5 @@
 const name = "sachin";
-let age = 54;
+let age = 34;
 let bal = 5849534853758934;
 
 console.log("hello");
@@ -11,3 +11,11 @@ update();
 
 console.log(bal);
 console.log("ki me hu hero");
+console.log("money hunny");
+console.log("bug final commit");
+
+function showage(){
+    console.log(age);
+}
+showage();
+
