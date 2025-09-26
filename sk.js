@@ -1,0 +1,10 @@
+const name = "sachin";
+let age = 54;
+let bal = 5849534853758934;
+
+console.log("hello");
+function update(){
+    bal+=53345435;
+}
+
+update();
