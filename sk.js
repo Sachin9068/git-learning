@@ -8,3 +8,5 @@ function update(){
 }
 
 update();
+
+console.log(bal);
