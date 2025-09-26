@@ -10,3 +10,4 @@ function update(){
 update();
 
 console.log(bal);
+console.log("ki me hu hero");
