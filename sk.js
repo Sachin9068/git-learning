@@ -19,3 +19,7 @@ function showage(){
 }
 showage();
 
+function showname(){
+    console.loh(name);
+}
+
