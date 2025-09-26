@@ -11,3 +11,9 @@ update();
 
 console.log(bal);
 console.log("ki me hu hero");
+
+function showage(value){
+    console.log(age+value);
+}
+
+showage(34);
