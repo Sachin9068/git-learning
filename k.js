@@ -6,3 +6,9 @@ console.log(login);
 
 const paymernt = "integrreteed payment";
 console.log(paymernt);
+<<<<<<< HEAD
+=======
+
+const upi = "integred upi";
+console.log(upi);
+>>>>>>> beac6c3 (upi added)
